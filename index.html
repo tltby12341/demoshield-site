@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DemoShield — Zero-Flicker Screen-Share Privacy Blur &amp; Demo Data Spoofer</title>
+    <meta
+      name="description"
+      content="Hide real Stripe revenue, customer emails, and API keys during screen shares and demos with zero-flicker blur and realistic fake data spoofing. 100% local Chrome MV3 extension."
+    />
+    <link rel="canonical" href="https://tltby12341.github.io/demoshield-site/" />
+    <style>
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: Inter, system-ui, -apple-system, Segoe UI, sans-serif;
+        background: #070a10;
+        color: #f1f5f9;
+        line-height: 1.65;
+      }
+      .wrap { max-width: 960px; margin: 0 auto; padding: 48px 24px 72px; }
+      a { color: #34d399; text-decoration: none; }
+      a:hover { text-decoration: underline; }
+      .badge {
+        display: inline-block;
+        padding: 5px 12px;
+        border-radius: 999px;
+        background: rgba(16, 185, 129, 0.14);
+        border: 1px solid rgba(16, 185, 129, 0.4);
+        color: #6ee7b7;
+        font-size: 13px;
+        font-weight: 600;
+      }
+      h1 { font-size: clamp(32px, 5vw, 52px); line-height: 1.12; margin: 16px 0; letter-spacing: -0.025em; }
+      h1 span { color: #34d399; }
+      .sub { font-size: 18px; color: #94a3b8; max-width: 680px; margin-bottom: 28px; }
+      .cta-row { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 48px; }
+      .btn {
+        display: inline-block;
+        padding: 13px 22px;
+        border-radius: 10px;
+        font-weight: 700;
+        font-size: 15px;
+      }
+      .btn-primary { background: #10b981; color: #052e16; }
+      .btn-primary:hover { background: #34d399; text-decoration: none; }
+      .btn-outline { border: 1px solid #334155; color: #f8fafc; background: #0d121d; }
+      .btn-outline:hover { background: #1e293b; text-decoration: none; }
+      .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; margin-bottom: 48px; }
+      .card {
+        background: #0d121d;
+        border: 1px solid #1e293b;
+        border-radius: 14px;
+        padding: 22px;
+      }
+      .card h3 { margin: 0 0 8px; font-size: 17px; color: #f8fafc; }
+      .card p { margin: 0; font-size: 14px; color: #94a3b8; }
+      footer {
+        border-top: 1px solid #1e293b;
+        padding-top: 24px;
+        font-size: 13px;
+        color: #64748b;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 12px;
+      }
+      .links { display: flex; flex-wrap: wrap; gap: 16px; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <span class="badge">Chrome Manifest V3 · 100% Zero-Network Local-First</span>
+      <h1>Share Your Screen Without Leaking <span>Revenue or API Keys</span></h1>
+      <p class="sub">
+        DemoShield protects live demos and recordings with zero-flicker CSS pre-injection, regex
+        auto-redaction, realistic demo text spoofing, and 1-click presets for Stripe, Gmail, Vercel,
+        and AWS — with zero outbound network requests.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://buy.stripe.com/14AbJ1bO25EPcNudNT83C02">Get Pro Early Bird ($19 One-Time)</a>
+        <a class="btn btn-outline" href="https://buy.stripe.com/28EbJ1g4id7h28Q8tz83C03">Pro Monthly ($6/mo)</a>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Zero-Flicker Reload Protection</h3>
+          <p>Injects domain blur rules at <code>document_start</code> so real numbers never flash when refreshing a page mid-demo.</p>
+        </div>
+        <div class="card">
+          <h3>Realistic Demo Text Spoofing</h3>
+          <p>Swap real customer emails, API keys, and Stripe revenue with clean deterministic fake data — toggle OFF to restore instantly.</p>
+        </div>
+        <div class="card">
+          <h3>100% Local · Zero Tracking</h3>
+          <p>Strict <code>connect-src 'none'</code> CSP, no <code>tabs</code> history permission, and WebCrypto Ed25519 offline Pro license keys.</p>
+        </div>
+      </div>
+
+      <footer>
+        <div>© 2026 QuantWorlds · <a href="./privacy.html">Privacy Policy</a> · Support: <a href="mailto:license@mail.quantworlds.com">license@mail.quantworlds.com</a></div>
+        <div class="links">
+          <span>More by QuantWorlds:</span>
+          <a href="https://redirect.quantworlds.com?utm_source=demoshield&utm_medium=footer_cross_promo">RedirectForge</a>
+          <a href="https://schemapulse.quantworlds.com?utm_source=demoshield&utm_medium=footer_cross_promo">SchemaPulse</a>
+          <a href="https://tltby12341.github.io/envdeck-site/">EnvDeck</a>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>

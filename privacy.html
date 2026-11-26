@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy — DemoShield</title>
+    <link rel="canonical" href="https://tltby12341.github.io/demoshield-site/privacy.html" />
+    <style>
+      body {
+        margin: 0;
+        font-family: Inter, system-ui, -apple-system, Segoe UI, sans-serif;
+        background: #070a10;
+        color: #e2e8f0;
+        line-height: 1.7;
+      }
+      .wrap { max-width: 740px; margin: 48px auto; padding: 0 20px; }
+      a { color: #34d399; text-decoration: none; }
+      a:hover { text-decoration: underline; }
+      h1 { color: #f8fafc; margin-bottom: 6px; }
+      h2 { color: #f8fafc; margin-top: 28px; font-size: 18px; }
+      p, li { color: #cbd5e1; font-size: 15px; }
+      .meta { color: #94a3b8; font-size: 13px; margin-bottom: 24px; }
+      .box {
+        background: rgba(16, 185, 129, 0.1);
+        border: 1px solid rgba(16, 185, 129, 0.35);
+        border-radius: 10px;
+        padding: 14px 18px;
+        color: #a7f3d0;
+        margin-bottom: 24px;
+      }
+      code {
+        background: #141923;
+        padding: 2px 6px;
+        border-radius: 4px;
+        color: #6ee7b7;
+        font-size: 13px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <p><a href="./index.html">← Back to DemoShield</a></p>
+      <h1>Privacy Policy — DemoShield</h1>
+      <div class="meta">Effective Date: November 26, 2026</div>
+
+      <div class="box">
+        <strong>Summary:</strong> DemoShield operates 100% locally inside your browser and enforces
+        <code>connect-src 'none'</code>. We make <strong>zero outbound network requests</strong> and
+        never collect, store, transmit, or sell any webpage content, browsing history, or personal data.
+      </div>
+
+      <h2>1. Data Collection</h2>
+      <p>
+        DemoShield collects zero personal data, zero webpage content, zero analytics, and zero
+        telemetry. All blur rules, regex redaction patterns, and demo text spoofing execute strictly
+        inside your local browser tab.
+      </p>
+
+      <h2>2. Local Storage</h2>
+      <p>
+        Your per-domain CSS selector rules, preset toggles, and optional Pro activation status are
+        stored exclusively on your device via Chrome's <code>chrome.storage.local</code> API.
+      </p>
+
+      <h2>3. Permissions Usage</h2>
+      <ul>
+        <li><code>storage</code>: saves your domain blur rules, auto-redaction preferences, and Pro activation status locally.</li>
+        <li><code>activeTab</code> &amp; <code>scripting</code>: enables the interactive Element Picker and applies your blur/spoof styles on pages you visit.</li>
+      </ul>
+
+      <h2>4. Payments &amp; Offline Licensing</h2>
+      <p>
+        Optional DemoShield Pro purchases are processed externally by Stripe. License keys are
+        verified 100% offline inside the extension using WebCrypto Ed25519 signature verification —
+        the extension never contacts any license server. For support, email
+        <a href="mailto:license@mail.quantworlds.com">license@mail.quantworlds.com</a>.
+      </p>
+    </div>
+  </body>
+</html>
