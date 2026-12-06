@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tltby12341.github.io/demoshield-site/sitemap.xml

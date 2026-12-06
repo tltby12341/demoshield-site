@@ -9,6 +9,72 @@
       content="Hide real Stripe revenue, customer emails, and API keys during screen shares and demos with zero-flicker blur and realistic fake data spoofing. 100% local Chrome MV3 extension."
     />
     <link rel="canonical" href="https://tltby12341.github.io/demoshield-site/" />
+    <meta name="msvalidate.01" content="27E12D4536C36BB3E29F7888F08E3DC2" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tltby12341.github.io/demoshield-site/" />
+    <meta property="og:title" content="DemoShield — Zero-Flicker Screen-Share Privacy Blur &amp; Demo Data Spoofer" />
+    <meta
+      property="og:description"
+      content="Hide real Stripe revenue, customer emails, and API keys during screen shares and demos with zero-flicker blur and realistic fake data spoofing. 100% local Chrome MV3 extension."
+    />
+    <meta property="og:image" content="https://tltby12341.github.io/demoshield-site/og-card.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="DemoShield — Zero-Flicker Screen-Share Privacy Blur &amp; Demo Data Spoofer" />
+    <meta
+      name="twitter:description"
+      content="Hide real Stripe revenue, customer emails, and API keys during screen shares and demos with zero-flicker blur and realistic fake data spoofing."
+    />
+    <meta name="twitter:image" content="https://tltby12341.github.io/demoshield-site/og-card.svg" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "SoftwareApplication",
+            "name": "DemoShield",
+            "applicationCategory": "UtilitiesApplication",
+            "operatingSystem": "Chrome",
+            "url": "https://tltby12341.github.io/demoshield-site/",
+            "downloadUrl": "https://chromewebstore.google.com/detail/omlnncfklfpdminfligapiccbhfdjcnp",
+            "description": "Zero-flicker Chrome Manifest V3 extension that blurs or spoofs sensitive Stripe revenue, customer emails, and API keys during live demos and screen recordings.",
+            "offers": [
+              { "@type": "Offer", "price": "0", "priceCurrency": "USD", "name": "DemoShield Free" },
+              { "@type": "Offer", "price": "19", "priceCurrency": "USD", "name": "DemoShield Pro Early Bird Lifetime" },
+              { "@type": "Offer", "price": "6", "priceCurrency": "USD", "name": "DemoShield Pro Monthly" }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Why does DemoShield say zero-flicker reload protection?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "DemoShield injects domain blur rules at document_start before the page paints, so real Stripe revenue or API keys never flash visibly when you refresh a tab mid-demo."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Does DemoShield send any screen or page data to a server?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. DemoShield enforces a strict connect-src 'none' Content Security Policy, avoids tabs history permissions, and verifies Pro keys 100% offline via WebCrypto Ed25519."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What is the difference between DemoShield Free and Pro?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "DemoShield Free includes click-to-blur on any website with zero-flicker reload protection. Pro ($19 early bird lifetime or $6/mo) unlocks realistic demo data spoofing, regex auto-redaction, and 1-click Stripe/Gmail/Vercel/AWS presets."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
     <style>
       * { box-sizing: border-box; }
       body {
@@ -105,13 +171,30 @@
         </div>
       </div>
 
+      <h2 style="font-size:22px;margin:0 0 16px;">Screen-Share Privacy Guides &amp; Alternatives</h2>
+      <div class="grid">
+        <a class="card" href="./blurweb-alternative.html" style="display:block;">
+          <h3>DemoShield vs BlurWeb →</h3>
+          <p>Free tier + $19 early-bird lifetime vs $67–$127, zero-flicker reload, and realistic demo spoofing.</p>
+        </a>
+        <a class="card" href="./blur-stripe-dashboard-screen-share.html" style="display:block;">
+          <h3>Blur Stripe Dashboard on Screen Share →</h3>
+          <p>Hide real MRR, payouts, customer emails &amp; secret keys during investor or sales demos.</p>
+        </a>
+        <a class="card" href="./hide-sensitive-data-loom-zoom.html" style="display:block;">
+          <h3>Hide Sensitive Data in Loom &amp; Zoom →</h3>
+          <p>Prevent accidental PII or API key leaks in product walkthroughs without post-editing.</p>
+        </a>
+      </div>
+
       <footer>
         <div>© 2026 QuantWorlds · <a href="./privacy.html">Privacy Policy</a> · Support: <a href="mailto:license@mail.quantworlds.com">license@mail.quantworlds.com</a></div>
         <div class="links">
           <span>More by QuantWorlds:</span>
-          <a href="https://redirect.quantworlds.com?utm_source=demoshield&utm_medium=footer_cross_promo">RedirectForge</a>
-          <a href="https://schemapulse.quantworlds.com?utm_source=demoshield&utm_medium=footer_cross_promo">SchemaPulse</a>
-          <a href="https://tltby12341.github.io/envdeck-site/">EnvDeck</a>
+          <a href="https://redirect.quantworlds.com?utm_source=demoshield&amp;utm_medium=footer_cross_promo">RedirectForge</a>
+          <a href="https://schemapulse.quantworlds.com?utm_source=demoshield&amp;utm_medium=footer_cross_promo">SchemaPulse</a>
+          <a href="https://tltby12341.github.io/envdeck-site/?utm_source=demoshield&amp;utm_medium=footer_cross_promo">EnvDeck</a>
+          <a href="https://einvoice.quantworlds.com?utm_source=demoshield&amp;utm_medium=footer_cross_promo">RechnungAPI</a>
         </div>
       </footer>
     </div>

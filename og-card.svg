@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070a10"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1040" cy="110" r="240" fill="#10b981" opacity="0.1"/>
+  <rect x="72" y="76" width="445" height="38" rx="19" fill="rgba(16,185,129,0.14)" stroke="rgba(16,185,129,0.4)"/>
+  <text x="94" y="101" font-family="Inter,system-ui,sans-serif" font-size="16" font-weight="600" fill="#6ee7b7">Chrome MV3 · Zero-Flicker · connect-src 'none'</text>
+  <text x="72" y="210" font-family="Inter,system-ui,sans-serif" font-size="58" font-weight="800" fill="#f8fafc">DemoShield</text>
+  <text x="72" y="285" font-family="Inter,system-ui,sans-serif" font-size="48" font-weight="800" fill="#34d399">Screen-Share Privacy Blur</text>
+  <text x="72" y="348" font-family="Inter,system-ui,sans-serif" font-size="48" font-weight="800" fill="#f8fafc">&amp; Realistic Demo Data Spoofer</text>
+  <text x="72" y="415" font-family="Inter,system-ui,sans-serif" font-size="23" fill="#94a3b8">Hide real Stripe MRR, emails &amp; API keys on Zoom, Loom &amp; Meet — with zero telemetry.</text>
+  <rect x="72" y="476" width="270" height="58" rx="10" fill="#0d121d" stroke="#1e293b"/>
+  <text x="207" y="512" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700" fill="#e2e8f0">Zero-Flicker Reload</text>
+  <rect x="362" y="476" width="280" height="58" rx="10" fill="#0d121d" stroke="#1e293b"/>
+  <text x="502" y="512" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700" fill="#e2e8f0">Stripe / AWS / Gmail Presets</text>
+  <rect x="662" y="476" width="210" height="58" rx="10" fill="#0d121d" stroke="#1e293b"/>
+  <text x="767" y="512" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700" fill="#e2e8f0">Ed25519 Offline</text>
+  <rect x="892" y="476" width="236" height="58" rx="10" fill="#10b981"/>
+  <text x="1010" y="512" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="20" font-weight="800" fill="#052e16">Free · $19 Pro</text>
+</svg>

@@ -1,0 +1,21 @@
+# DemoShield — Screen-Share Privacy Blur & Demo Data Spoofer
+
+> Zero-network Chrome Manifest V3 extension that blurs or spoofs Stripe revenue, customer emails, and API keys during screen shares, Zoom/Meet calls, and Loom recordings.
+
+## Live URLs
+- Landing Page: https://tltby12341.github.io/demoshield-site/
+- Chrome Web Store: https://chromewebstore.google.com/detail/omlnncfklfpdminfligapiccbhfdjcnp
+- BlurWeb Alternative: https://tltby12341.github.io/demoshield-site/blurweb-alternative.html
+- Blur Stripe Dashboard Guide: https://tltby12341.github.io/demoshield-site/blur-stripe-dashboard-screen-share.html
+- Hide Sensitive Data on Loom & Zoom: https://tltby12341.github.io/demoshield-site/hide-sensitive-data-loom-zoom.html
+- Zero-Network Privacy Policy: https://tltby12341.github.io/demoshield-site/privacy.html
+
+## Key Capabilities
+- **Zero-Flicker Pre-Injection (`document_start`)**: Applies domain blur rules before paint so sensitive numbers never flash on page reload.
+- **Realistic Demo Text Spoofing**: Replaces real emails, revenue figures, and API keys with clean fake values (toggle OFF to restore instantly).
+- **1-Click Presets**: Built-in presets for Stripe, Gmail, Vercel, and AWS.
+- **Strict `connect-src 'none'` CSP & Offline Ed25519 Keys**: Zero telemetry and zero outbound network requests.
+
+## Pricing
+- Free Tier: Click-to-blur any element + zero-flicker reload protection.
+- Pro Early Bird Lifetime ($19 one-time) or Pro Monthly ($6/mo).
